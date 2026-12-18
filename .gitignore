@@ -1,0 +1,24 @@
+# 수업에서 제공한 파일과 데이터는 올리지 않는다
+Main.c
+Network.c
+Network.h
+ViT_seq.c
+ViT_seq.h
+comparator.c
+comparator.h
+dirent.c
+dirent.h
+Data/
+Network/
+*.bin
+
+# 빌드 산출물
+x64/
+bin/
+obj/
+.vs/
+*.user
+*.exe
+*.obj
+*.pdb
+*.ilk
